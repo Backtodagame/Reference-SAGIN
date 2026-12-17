@@ -11,7 +11,7 @@ def load_data(file_in):
     else:
         raise ValueError("File phải có đuôi .npy hoặc .pkl")
     
-data = load_data("satellite/final_data.npy")
+data = load_data("/kaggle/input/datasets/trisleevawnminh/satellite-npy/satellite.npy")
 
 def get_random_300(data, n_steps=300, max_trials=1000, reindex=True):
     
