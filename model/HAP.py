@@ -81,7 +81,7 @@ def reorder_top_list_with_prev(prev_sat_id, top_list, topk=30):
                 new_top_list.append(sat)
     else:
         # thêm prev vào đầu với giá trị 0
-        new_top_list.append((prev_sat_id, 0, 0.0, 0, 0.0,(0,0,0)))
+        new_top_list.append((prev_sat_id, 0, 0.0, 0, 0.0))
         new_top_list.extend(top_list)
 
     # cắt xuống topk

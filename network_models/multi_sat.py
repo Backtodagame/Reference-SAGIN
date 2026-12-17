@@ -267,12 +267,12 @@ def get_sat():
                         )
 
             your_result = C_FSO(slant, 90 - elev)/11318001312.651266
-            # step_results.append(
-            #     (sat_name, elev, vt, slant, your_result, (east, north, up))
-            # )
             step_results.append(
-                (sat_name, elev, vt, slant, your_result)
+                (sat_name, elev, vt, slant, your_result, (east, north, up))
             )
+            # step_results.append(
+            #     (sat_name, elev, vt, slant, your_result)
+            # )
 
         results_per_step[t_idx] = step_results
     return results_per_step

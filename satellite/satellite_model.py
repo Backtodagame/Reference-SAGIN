@@ -12,6 +12,7 @@ def load_data(file_in):
         raise ValueError("File phải có đuôi .npy hoặc .pkl")
     
 data = load_data("/kaggle/input/datasets/trisleevawnminh/satellite-npy/satellite.npy")
+# data = load_data(r"E:\NCKH\Mobility_Aware_SAGIN\Mobility-aware-for-SAGIN\Channel_Modeling\satellite\satellite.npy")
 
 def get_random_300(data, n_steps=300, max_trials=1000, reindex=True):
     
