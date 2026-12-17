@@ -103,7 +103,7 @@ def build_observation_hap(step_idx, results_per_step, cfso_uav_list, prev_sat_id
     vt_vec = np.zeros(topk, dtype=float)
     cfso_vec = np.zeros(topk, dtype=float)
     
-    for i, (sat_name, elev, vt, slant, c_fso) in enumerate(top_list[:topk]):
+    for i, (sat_name, elev, vt, slant, c_fso, _) in enumerate(top_list[:topk]):
         vt_vec[i] = vt / 150.0
         cfso_vec[i] = c_fso
 
